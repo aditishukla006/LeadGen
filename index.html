@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grabity | Lead Automation Platform</title>
+  <meta name="description" content="Grabity automates lead purchasing, lead management, and growth workflows for MSMEs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-row">
+      <div class="header-main">
+        <a href="#home" class="brand">
+          <span class="brand-mark">
+            <img src="assets/lucid-origin_Modern_professional_logo_icon_bold_upward_arrow_integrated_smoothly_into_a_geome-0.jpg" alt="Grabity logo" />
+          </span>
+          <span class="brand-copy">
+            <span class="brand-text">Grabity</span>
+            <span class="brand-tagline">
+              <span class="brand-tagline-text">Grab every opportunity</span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#future">Future</a>
+          <a href="#book-demo">Book Demo</a>
+          <a href="#intro-video">Video</a>
+          <a href="#suggestions">Suggest</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <a class="btn btn-small" href="#book-demo">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <span class="mobile-drawer-title">Menu</span>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">Close</button>
+    </div>
+    <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#future">Future</a>
+      <a href="#book-demo">Book Demo</a>
+      <a href="#intro-video">Video</a>
+      <a href="#suggestions">Suggest</a>
+      <a class="btn btn-small mobile-drawer-cta" href="#book-demo">Contact Us</a>
+    </nav>
+  </aside>
+
+  <main>
+    <div class="page-backdrop" aria-hidden="true">
+      <div class="page-backdrop-line"></div>
+      <div class="page-backdrop-grid"></div>
+      <div class="page-backdrop-glow page-backdrop-glow-primary"></div>
+      <div class="page-backdrop-glow page-backdrop-glow-secondary"></div>
+    </div>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <!--<p class="eyebrow">GRABITY TEMPLATE SHOWCASE</p>-->
+          <h1>Smart solution for lead operations and business growth.</h1>
+          <!--<p class="hero-copy">
+            Professional template-style landing experience with automation-first messaging and strong conversion focus.
+          </p>-->
+            <p class="hero-copy">
+              Grabity automates lead purchasing, lead management, and growth workflows for MSMEs.
+          <div class="hero-actions">
+            <a href="#book-demo" class="btn">Book a Demo</a>
+            <a href="#about" class="btn btn-outline">View Sections</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>Automatic lead purchase
+</strong>
+              <span>Lead Operations</span>
+            </div>
+            <div class="stat">
+              <strong>Utilities your total purchase power
+</strong>
+              <span>Lead Workflow</span>
+            </div>
+            <div class="stat">
+              <strong>Automatic first reply increases visibility
+</strong>
+              <span>Enhanced Visibility</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="slider-card" aria-live="polite">
+            <div class="slide slide-purchase active">
+              <h3>Automatic Lead Purchasing</h3>
+              <p>Automatically buy high-intent leads from selected sources based on your target criteria.</p>
+            </div>
+            <div class="slide slide-growth">
+              <h3>Company Growth Dashboard</h3>
+              <p>Track revenue movement, conversion trends, and campaign performance from one visual view.</p>
+            </div>
+            <div class="slide slide-management">
+              <h3>Automatic Lead Management</h3>
+              <p>Distribute, prioritize and follow up leads with reminders and status automation.</p>
+            </div>
+            <div class="slide-dots" id="slideDots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">About Us</p>
+          <h2>What we deliver</h2>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="card reveal">
+            <h3>Automatic Lead Purchasing</h3>
+            <p>Platform-based lead sourcing with quality filters and category control.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Automatic Lead Manager</h3>
+            <p>Complete lead lifecycle management from assignment to follow-up updates.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Save Time and Money</h3>
+            <p>Reduce manual operations and improve sales efficiency with automation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="future">
+      <div class="container">
+        <div class="section-head reveal">
+         <!---<p class="section-kicker">Roadmap</p>-->
+          <h2>Future Developments</h2>
+        </div>
+
+        <div class="card-grid five-col">
+          <div class="card mini reveal">Automatic WhatsApp Chat Bot</div>
+          <div class="card mini reveal">Automatic CRM Software</div>
+          <div class="card mini reveal">Automatic Purchase</div>
+          <div class="card mini reveal">Automatic Inventory Management</div>
+          <div class="card mini reveal">Grabity AI Agent for MSMEs</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book-demo">
+      <div class="container split-grid">
+        <div class="reveal demo-info-card">
+          <div class="section-head compact">
+            <p class="section-kicker">Book a Demo</p>
+            <h2>Request your demo directly with the form</h2>
+          </div>
+          <p class="muted">Fill in your details and our team will contact you to schedule the right demo for your business.</p>
+          <div class="demo-points">
+            <div>
+              <strong>15-30 min</strong>
+              <p>Quick product walkthrough</p>
+            </div>
+            <div>
+              <strong>Live Use Cases</strong>
+              <p>See automatic lead flow in action</p>
+            </div>
+            <div>
+              <strong>Custom Setup Plan</strong>
+              <p>Based on your current lead sources</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="demoForm" class="form-card reveal" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="customerName">Name</label>
+              <input id="customerName" name="customerName" type="text" placeholder="Your full name" required />
+            </div>
+
+            <div>
+              <label for="companyName">Company Name</label>
+              <input id="companyName" name="companyName" type="text" placeholder="Company name"  />
+            </div>
+
+            <div>
+              <label for="website">Website</label>
+              <input id="website" name="website" type="url" placeholder="https://example.com" />
+            </div>
+
+            <div>
+              <label for="email">Email ID</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com"  />
+            </div>
+
+            <div>
+              <label for="contactNumber">Contact Number</label>
+              <input id="contactNumber" name="contactNumber" type="tel" placeholder="+91" required />
+            </div>
+
+            <div class="field-wide">
+              <label for="address">Address</label>
+              <textarea id="address" name="address" rows="2" placeholder="City, State" ></textarea>
+            </div>
+
+            <div class="field-wide">
+              <label for="leadSources">How you get leads? (Multiple Selection)</label>
+              <select id="leadSources" name="leadSources" multiple size="6" required>
+                <option value="Indiamart">Indiamart</option>
+                <option value="Tradindia">Tradindia</option>
+                <option value="Ajjoo">Ajjoo</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Facebook">Facebook</option>
+                <option value="Instagraam">Instagraam</option>
+                <option value="Google Website">Google Website</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" type="submit">Submit</button>
+          <p id="demoFormMessage" class="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <section class="section" id="intro-video">
+      <div class="container split-grid">
+        <div class="reveal">
+          <div class="section-head compact">
+            <p class="section-kicker"> Introduction video</p>
+            <h2>Software walkthrough</h2>
+          </div>
+          <p class="muted">See how Grabity works in action with a quick video walkthrough.</p>
+        </div>
+
+        <div class="video-wrap reveal">
+          <iframe
+            src="https://drive.google.com/file/d/1XFNtcLeEMzlbsUiUpCDNk-AGV3OM1dIj/preview"
+            title="Grabity Software Introduction"
+            allow="autoplay"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container split-grid">
+        <div class="reveal">
+          <div class="section-head compact">
+            <p class="section-kicker">Client Reviews</p>
+            <h2>What our clients say</h2>
+          </div>
+          <p class="muted">Short feedback from teams using Grabity to purchase, manage, and convert leads.</p>
+        </div>
+
+        <div class="review-slider reveal" aria-live="polite">
+          <div class="review-card active">
+            <p class="review-quote">Amazing product! Sales increased by 20% and lead buying is now fully optimized.
+Custom filters make everything efficient—great job 👍.</p>
+            <p class="review-meta">
+              <span class="review-name">Harikrushn Patel</span>
+              <span class="review-role">Co Founder</span>
+            </p>
+          </div>
+          <div class="review-card">
+            <p class="review-quote">Really impressed! Saves time, works fast, and makes choosing the right leads very easy 👏.</p>
+            <p class="review-meta">
+              <span class="review-name">Vandan Mistry</span>
+              <span class="review-role">Founder</span>
+            </p>
+          </div>
+          <div class="review-card">
+            <p class="review-quote">Nice work! Everything runs efficiently and saves time 👍.</p>
+            <p class="review-meta">
+              <span class="review-name">Parthesh Thakkar</span>
+              <span class="review-role">Founder</span>
+            </p>
+          </div>
+
+          <div class="review-dots" id="reviewDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="suggestions">
+      <div class="container split-grid">
+        <div class="reveal">
+          <div class="section-head compact">
+            <p class="section-kicker">Your Suggestion</p>
+            <h2>Send feedback directly</h2>
+          </div>
+        </div>
+
+        <form id="suggestionForm" class="form-card reveal" novalidate>
+          <label for="suggestionName">Name</label>
+          <input id="suggestionName" name="suggestionName" type="text" required />
+
+          <label for="suggestionEmail">Email</label>
+          <input id="suggestionEmail" name="suggestionEmail" type="email"  />
+
+          <label for="suggestionMessage">Message</label>
+          <textarea id="suggestionMessage" name="suggestionMessage" rows="4" required></textarea>
+
+          <button class="btn" type="submit">Send Suggestion</button>
+          <p id="suggestionMessageStatus" class="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; <span id="year"></span> Grabity. All rights reserved.</p>
+      <p class="footer-line">Grab Every Opportunity.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
